@@ -1,0 +1,107 @@
+h1{
+    color: rgb(186, 30, 30)25.15)25.15)
+    font-size: 50px;
+    
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Creepster", system-ui;
+}
+
+body{
+background: black;
+color: rgb(252, 251, 251);
+padding: 60px 20px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.etiqueta {
+    color: aliceblue;
+}
+
+h1{
+    font-size: 52px;
+    font-weight: 800;
+    color: rgb(186, 30, 30);
+
+}
+
+span{
+    color: rgb(255, 254, 254);
+}
+
+.subtitulo {
+    color: rgb(80, 85, 88);
+    margin-top: 16px;
+    font-size: 18px;
+}
+
+.caixa-entrada{
+    width: 620px;
+    background-color: rgb(36, 35, 35);
+    border-radius: 16px;
+    padding: 12px;
+    margin-top: 30px;
+    display: flex;
+    
+
+}
+
+textarea{
+    width: 80%;
+    resize: none;
+    outline: none;
+    background: transparent;
+    padding: 8px;
+    color: aliceblue;
+    font-size: 15px;
+    border: none;
+}
+
+button{
+    width: 20%;
+    padding: 10px 24px;
+    color: aliceblue;
+    background: rgb(186, 30, 30);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.caixa-resultado{
+    width: 1400px;
+    display: flex;
+    padding: 24px;
+    margin-top: 40px;
+    background-color: rgb(125, 114, 114);
+    border-radius: 12px;
+    border: 1px solid red;
+    gap: 24px;
+}
+
+.bloco-codigo{
+    width: 30%;
+    background-color: rgb(36, 35, 35);
+    padding: 20px;
+    font-size: 12px;
+    color: brown;
+    white-space: pre-wrap;
+    overflow: auto;
+    height: 600px;
+    border-radius: 12px;
+    border: 1px solid red;
+}
+
+.bloco-site{
+    width: 70%;
+    height: 600px;
+    border: 1px solid red;
+    border-radius: 12px;
+    background-color: rgb(93, 90, 90);
+}
